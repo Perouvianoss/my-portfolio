@@ -21,17 +21,36 @@ A modern, performant, and responsive developer portfolio built with React + Vite
 
 ## 🚀 Quick Start
 
-### Development
+### Prerequisites
 
+Before running the project, make sure you have:
+- **Node.js** (version 16 or higher) - [Download here](https://nodejs.org/)
+- **npm** (comes with Node.js) or **yarn**
+
+### Installation & Running
+
+1. **Install dependencies** (Required first time or after pulling new changes):
 ```bash
-# Install dependencies
 npm install
+```
 
-# Start development server
+2. **Start development server**:
+```bash
 npm run dev
 ```
 
 The app will be available at `http://localhost:5173`
+
+### Troubleshooting
+
+**Error: "vite: not found"** or **"Cannot find module"**
+- Solution: Run `npm install` first to install all dependencies
+
+**Port already in use**
+- Solution: The dev server will automatically try the next available port
+
+**Build fails**
+- Solution: Delete `node_modules` and `package-lock.json`, then run `npm install` again
 
 ### Build for Production
 
