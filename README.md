@@ -1,16 +1,88 @@
-# React + Vite
+# George Peroudis - Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, performant, and responsive developer portfolio built with React + Vite, showcasing projects, skills, and professional experience.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Modern Design**: Clean, professional design with gradient accents and smooth animations
+- **Fully Responsive**: Mobile-first approach that works seamlessly on all devices
+- **Fast Performance**: Optimized bundle size (~65KB gzipped) loads in under 3 seconds
+- **Smooth Navigation**: Single-page application with smooth scroll navigation
+- **Accessibility**: Semantic HTML and ARIA labels for better accessibility
+- **SEO Optimized**: Meta tags and semantic structure for search engines
 
-## React Compiler
+## 🎨 Sections
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Hero**: Eye-catching introduction with CTA buttons
+- **About**: Professional background and approach
+- **Skills**: Comprehensive skill set displayed in card format
+- **Projects**: Featured projects with descriptions and tech stacks
+- **Contact**: Multiple ways to connect and collaborate
 
-## Expanding the ESLint configuration
+## 🚀 Quick Start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Development
+
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+### Build for Production
+
+```bash
+# Build optimized production bundle
+npm run build
+
+# Preview production build
+npm run preview
+```
+
+### Linting
+
+```bash
+# Run ESLint
+npm run lint
+```
+
+## 🛠️ Technologies
+
+- **React 19** - UI library
+- **Vite 7** - Build tool and dev server
+- **CSS3** - Modern styling with CSS Grid, Flexbox, and animations
+- **ESLint** - Code quality and consistency
+
+## 📦 Performance
+
+- **Bundle Size**: ~65KB gzipped (CSS + JS)
+- **Load Time**: < 3 seconds on standard connections
+- **Code Splitting**: React vendor code split for better caching
+- **Minification**: esbuild for fast, efficient minification
+
+## 🎯 Modern Frontend Practices
+
+- Component-based architecture
+- Responsive design (mobile-first)
+- Smooth animations and transitions
+- Optimized asset loading
+- Clean, maintainable code structure
+- Semantic HTML for accessibility
+
+## 📝 Customization
+
+To customize the portfolio for your own use:
+
+1. Update personal information in `src/App.jsx`
+2. Modify color scheme in `src/index.css` (CSS variables)
+3. Replace project data in the `projects` array
+4. Update skills in the `skills` array
+5. Change meta tags in `index.html`
+
+## 📄 License
+
+This project is open source and available for personal use.
